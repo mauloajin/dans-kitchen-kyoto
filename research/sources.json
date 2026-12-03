@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "洋食店 團’sキッチン",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:30-14:00, 17:30-22:00",
+      "月曜日の営業時間": "11:30-14:00, 17:30-22:00",
+      "火曜日の営業時間": "11:30-14:00, 17:30-22:00",
+      "水曜日の営業時間": "",
+      "木曜日の営業時間": "",
+      "金曜日の営業時間": "11:30-14:00, 17:30-22:00",
+      "土曜日の営業時間": "11:30-14:00, 17:30-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=8192636465596334243"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=8192636465596334243",
+    "https://tabelog.com/kyoto/A2601/A260201/26039526/",
+    "https://www.instagram.com/danskitchen20230515/",
+    "https://danskitchen-kyoto.com/"
+  ],
+  "photoSource": {
+    "folder": "12K07KlX7Izlq4LZD01eO54uiMftkg7FP",
+    "hero": {
+      "driveId": "14I-6S35DpmrxWpIf4qCChJSVZIOQQdQF",
+      "title": "18_洋食と付け合わせ.jpg",
+      "width": 640,
+      "height": 541
+    },
+    "detail": {
+      "driveId": "1hIj4Sh1FHSOBslN0gadAUXu1rICLS4Jf",
+      "title": "16_一皿とテーブル.jpg",
+      "width": 480,
+      "height": 640
+    }
+  },
+  "omissions": [
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
